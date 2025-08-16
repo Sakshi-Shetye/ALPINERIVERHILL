@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Testmonials</title>
+        <link rel="stylesheet" type="text/css" href="alpine.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+ </head>
+    <body>
+        <!-- ========================================================================================= -->
+        <header>
+            <nav>
+                <a href="AplineRiverhill.html"><img src="images/logo.png"></a>
+                <h2><strong>
+                    Apline Riverhill
+                </strong></h2>
+                <div class="links" id="lnk">
+                    <i  class="bx bx-x" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="AplineRiverhill.html"><b>HOME</b></a></li>
+                        <li><a href="c-19.html"><b>COVID-19 SAFTY PRACTICES </b></a></li>
+                        <li><a href="offer.html"><b>OFFERS</b</a></li>
+                            <li><a href="contact.html"><b>CONTACT US</b></a></li>
+                            
+                            <li><a href="test.html"><b>TESTIMONIALS</b></a></li>
+                            <li><a href="abt.html"><b>ABOUT US</b></a></li>
+                            
+                        </ul>
+                    </div>
+                    
+                    <i class="bx bx-menu" onclick="showMenu()"></i> 
+                    
+                </nav>
+            </header>
+    
+        
+        <!-- ======================================================================================== -->
+        <div class="container">
+            <div class="h1">
+            <h1><u>What Our Guest Say About Us?</h1>
+            <h4>Every Review Matters...</u></h4>
+        </div>
+        <section class="cnt">
+        
+            <div class="Testmonials">
+                <div class="test-content">
+                    <!-- <div class="slide"> -->
+                        <div>
+                        <i class="bx bxs-quote-alt-left quote-icon"></i>
+                        <p>
+                           A stay at Alpine Riverhill let's you experience Lonavala's natural beauty in an intimate environment. One of Lonavala's most sought-after villas, a stay at Alpine Riverhill promises all the comforts of home and the luxury of a hotel. Located amongst greenery, this grand space is replete with amenities. Here, you can spend your days enjoying the soothing mountain breeze as the on-site staff attend to your needs. As the sun sets, take a stroll by the pool, where you can enjoy mouth-watering grilled tandoori dishes.
+                        </p>
+                        <!-- <i class="bx bxs-quote-alt-left quote-icon"></i> -->
+                        
+                    </div>
+                  
+                    
+            </div>
+        </div>
+        
+        
+        
+        <div class="pagination">
+            
+            <button class="b1" onclick="bkb1()"><img  class="img" src="images/previous.jpg"></button>
+            <ul>
+                
+                <li class="link active" value="1" onclick="activeLink()">1</li>
+                <li class="link" value="2" onclick="activeLink()">2</li>
+                <li class="link" value="3" onclick="activeLink()">3</li>
+                <li class="link" value="4" onclick="activeLink()">4</li>
+                <li class="link" value="5" onclick="activeLink()">5</li>
+                <li class="link" value="6" onclick="activeLink()">6</li>
+                <li class="link" value="7" onclick="activeLink()">7</li>
+                <li class="link" value="8" onclick="activeLink()">8</li>
+                <li class="link" value="9" onclick="activeLink()">9</li>
+                <li class="link" value="10" onclick="activeLink()">10</li>
+                <li class="link" value="11" onclick="activeLink()">11</li>
+                
+            </ul>
+            <button class="b2" onclick="nkb2()"><img class="img" src="images/previous.jpg"></button>
+       
+            
+            
+        </div>
+    
+        
+    </section>
+    
+    
+    
+    
+    <script>
+        let link=document.getElementsByClassName("link");
+        let currentValue=1;
+        function activeLink(){
+            for(l of link){
+                l.classList.remove("active");
+            }
+            event.target.classList.add("active");
+            currentValue=event.target.value;
+        }
+        function bkb1()
+        {
+            if(currentValue>1);{
+                
+                for(l of link){
+                    l.classList.remove("active");      
+                }
+                currentValue--;
+                link[currentValue-1].classList.add("active");
+            }
+        }
+        
+        function nkb2()
+        {
+            if(currentValue< 11);{
+                
+                for(l of link){
+                    l.classList.remove("active");      
+                }
+                currentValue++;
+                link[currentValue-1].classList.add("active");
+            }
+        }
+        </script>
+    <!-- ============ new ========== -->
+    <!-- <script>
+        var paginationContainer = document.getElementsByClassName("pagination");
+var textContainer = document.getElementsByClassName("text-content");
+var currentPage = 1;
+var totalPages = 11;
+
+function createPaginationButton(text, pageNum) {
+    var button = document.createElement('button');
+    button.textContent = text;
+    button.classList.add('pagination-button');
+    if (pageNum === currentPage) {
+        button.classList.add('active');
+    }
+    button.addEventListener('click', function () {
+        currentPage = pageNum;
+        renderText();
+        updatePagination();
+    });
+    return button;
+}
+
+function updatePagination() {
+    paginationContainer.innerHTML = '';
+    for (var i = 1; i <= totalPages; i++) {
+        var button = createPaginationButton('Page ' + i, i);
+        paginationContainer.appendChild(button);
+    }
+}
+
+function renderText() {
+    textContainer.textContent = 'You are viewing page ' + currentPage;
+}
+
+updatePagination();
+renderText();
+</script> -->
+<div class="footer-top mt-4"></div>
+<footer class="page-footer font-small warning-color">
+<div class="container text-center text-md-left p-5">
+    <div class="row">
+        <div class="col-md-4 mt-md-0 mt-3 pr-5">
+            <h5 class="text-uppercase"> <img src="images/logo.png" alt="Alpine Logo" class="logo"><h2> Alpine
+                Riverhill</h2></h5>
+            <p>Alpine Riverhill Villa is a modern & upscale vacation rental villa that is passionate about ‘making moments’ and recognising that small gestures make a big difference to our guests. We do ordinary things in an extraordinary way – a philosophy that has defined our brand’s success from the very start.</p>
+        </div>
+        <hr class="clearfix w-100 d-md-none pb-3">
+        <div class="col-md-3 mb-md-0 mb-3">
+            <h5 class="text-uppercase">Quick Links:</h5>
+            <ul class="list-unstyled">
+                <li><a href="AplineRiverhill.html"><i class="fas fa-home"></i> &nbsp;Home</a></a></li>
+                <li><a href="c-19.html"><i class="fas fa-virus"></i> &nbsp;Covid-19 Safety Practices</a></li>
+                <li><a href="offer.html"><i class="fas fa-crown"></i> &nbsp;Offers</a></li>
+                <li><a href="test.html"><i class="fas fa-quote-left"></i> &nbsp;Testimonials</a></li>
+                <li><a href="abt.html"><i class="fas fa-info-circle"></i> &nbsp;About Us</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> &nbsp;Contact Us</a></li>
+            </ul>
+            <hr class="clearfix w-100 d-md-none pb-3">
+        </div>
+        <div class="col-md-5 mb-md-0 mb-3">
+            <h5 class="text-uppercase">Contact Details:</h5>
+            <h6>Address:</h6>
+            <address>Bungalow no. 01, River Hill Park Society, Near Sai Brooklands, Opp. Sidhu Dhaba, Takve, Old Mumbai-Pune Highway, Lonavala - 410405</address>
+            <h6>Contact Number:</h6>
+            <p><a href="tel:+919930247992">+919930247992</a> / <a href="tel:+919667555554">+919667555554</a></p>
+            <h6>Social Links:</h6>
+            <a href="https://www.facebook.com/alpine.riverhill/" target="_blank" class="social-facebook"><i class="bx-fw bx bxl-facebook-square"></i>Facebook</a><br>
+            <a href="https://www.instagram.com/alpine.riverhill/" target="_blank" class="social-instagram" ><i class="bx bxl-instagram"></i>Instagram</a><br>
+            <a href="//api.whatsapp.com/send?phone=919667555554" target="_blank" class="social-whatsapp"><i class="bx bxl-whatsapp-square"></i>Whatsapp</a><br>
+            <a href="https://www.pinterest.com/alpineriverhillvilla" target="_blank" class="social-google"><i class="bx bxl-pinterest"></i>Pinterest</a><br>
+            <a href="https://www.snapchat.com/add/alpineriverhill" target="_blank" class="social-snapchat"><i class="bx bxl-snapchat" ></i>Snapchat</a><br>
+            <a href="https://www.youtube.com/channel/UCF9uuv6xde1mg8YmdDuP8Kg" target="_blank" class="social-youtube"><i class="bx bxl-youtube"></i>YouTube</a><br>
+            <a href="https://www.google.co.in/travel/hotels/alpine%20riverhill/entity/CgoIm_X7ktrajLUaEAE/overview?g2lb=2502548%2C4258168%2C4260007%2C4274032%2C4305595%2C4306835%2C4317915%2C4326765%2C4328159%2C4329288%2C4330862%2C4366684%2C4373849%2C4381263%2C4382623%2C4385383%2C4386665%2C4388729%2C4395397%2C4270859%2C4284970%2C4316256%2C4356900&hl=en&gl=in&un=1&q=alpine%20riverhill&rp=EJv1-5La2oy1GjgCQABIAQ&ictx=1&utm_campaign=sharing&utm_medium=link&utm_source=htls&hrf=KhYKBwjkDxAGGA8SBwjkDxAGGBAYASgA" target="_blank" class="social-google"><i class='bx bxl-google'></i>Google</a>
+        </div>
+    </div>
+</div>
+
+ <div class="footer-copyright text-center warning-color-dark text-white py-3">
+    <div class="row">
+        <div class="copyright">
+            &copy; 2020 Alpine Riverhill | All Rights Reserved
+        </div>
+        <div class="col-md-3 col-sm-12 text-center">
+       <a href="https://www.hertzsoft.com/" target="_blank"> Designed by <img height="20px" src="images/hertzsoft-squarelogo-.png" alt="Hertzsoft Technologies Pvt. Ltd.">Hertzsoft pvt.ltd </a>
+        </div>
+    </div>
+</div>
+</footer>
+</div> 
+</body>
+</html>
